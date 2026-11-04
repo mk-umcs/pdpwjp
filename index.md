@@ -36,18 +36,18 @@ Materiały do kursu &bdquo;Przetwarzanie danych przestrzennych w języku Python&
 - **Inne materiały**
     * [Python GDAL/OGR Cookbook](https://pcjericks.github.io/py-gdalogr-cookbook/)
 
-### Inne biblioteki przydatne przy obsłudze danych wektorowych
+#### Inne biblioteki przydatne przy obsłudze danych wektorowych
 * [Fiona: access to simple geospatial feature data](https://fiona.readthedocs.io/)
 * [Shapely](https://shapely.readthedocs.io/)
 * [GeoPandas](https://geopandas.org/)
 * [pandas](https://pandas.pydata.org/)
     
 
-### Inne biblioteki przydatne przy obsłudze danych rastrowych
+#### Inne biblioteki przydatne przy obsłudze danych rastrowych
 * [Rasterio: access to geospatial raster data](https://rasterio.readthedocs.io/)
 * [NumPy](https://numpy.org/)
 
-### Inne biblioteki
+#### Inne biblioteki
 * [ppyproj Documentation](https://pyproj4.github.io/pyproj/)
 * [GeoPy’s documentation](https://geopy.readthedocs.io/)
 
