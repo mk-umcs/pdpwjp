@@ -17,6 +17,7 @@ project:
       children:
         - file: zadania/01-wektorowe-odczyt.md
         - file: zadania/02-wektorowe-zapis.md
+        - file: zadania/03-rastrowe.md
 site:
   template: book-theme
   options:
