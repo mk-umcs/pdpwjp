@@ -13,6 +13,10 @@ project:
     - title: Materiały
       children:
         - file: materialy/pixi-tutorial.md
+        - title: NumPy
+          children:
+            - file: materialy/numpy/numpy_wprowadzenie.ipynb
+            - file: materialy/numpy/numpy_analizy_rastrowe.ipynb
     - title: Zadania
       children:
         - file: zadania/01-wektorowe-odczyt.md
